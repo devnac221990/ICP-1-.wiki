@@ -21,13 +21,13 @@ Python 3:
 * This version of python supports modern techniques like AI, machine learning and data science
 
 
-Problem Description
-Program 1: Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
+**Problem Description**
+**Program 1**: Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 
 Problem Solution
 The python syntax is used by writing the command directly in the command line.
 **# Python Version 3**
-1. to assign a variable the string
+1. to assign a variable to the string
 2. delete two characters from the string
 3. print the string consisting of the remaining characters
 4. Reverse the characters in the string and print them in backward order
@@ -62,7 +62,9 @@ noht
 
 
 Process finished with exit code 0
-Program 2: Take two numbers from user and perform arithmetic operations on them.
+
+
+**Program 2:** Take two numbers from user and perform arithmetic operations on them.
 
 Problem Solution
 1. num1 variable is assigned to the int command where the user will give the input number 1
@@ -92,17 +94,17 @@ sum of 22 and 33 is: 55
 
 Process finished with exit code 0
 
-3. Problem Description
+**Program 3:** Problem Description
 Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex
 
 Problem Solution
-1. A variable is assigned a given string consisting of characters and words.
-2. The goal is to replace the any given word with another word
+1. A variable is assigned to a given string consisting of characters and words.
+2. The goal is to replace any given word with another word
 3. In the given example the sentence consists of multiple occurrences of the word python which will be replaced by pythons.
 
 Problem Description:
 1. a variable d is assigned the string i love playing with python, python is a language, also python are snakes.
-2. In the above string there are multiple occurrences of the word python. 
+2. In the above string, there are multiple occurrences of the word python. 
 When we print the variable d the above string is displayed.
 3. the next step is to replace the word python in with pythons wherever it occurs in the string.
 4. the command replace will replace the word python with pythons at every place in the string.
